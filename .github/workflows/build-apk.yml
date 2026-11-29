@@ -12,9 +12,8 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: subosito/flutter-action@v2
         with: { channel: stable, cache: true }
-      - name: Generate platform folders and overlay native engine
+      - name: Overlay native engine
         run: |
-          flutter create --org com.kudukudupukaaran --project-name kudukudupukaaran --platforms=android .
           cp -R native_overlay/android/. android/
           flutter pub get
       - run: flutter test
