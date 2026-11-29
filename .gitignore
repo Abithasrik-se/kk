@@ -1,0 +1,12 @@
+.dart_tool/
+build/
+dist/
+.flutter-plugins*
+*.iml
+.idea/
+local.properties
+key.properties
+*.jks
+*.keystore
+.env
+Pods/

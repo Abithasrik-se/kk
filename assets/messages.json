@@ -1,0 +1,482 @@
+[
+ {
+  "id": 1,
+  "lang": "en",
+  "cat": 1,
+  "tone": "poetic",
+  "len": "s",
+  "text": "The sky changes its colours every morning. You are allowed to change, grow, and become someone new too."
+ },
+ {
+  "id": 2,
+  "lang": "en",
+  "cat": 3,
+  "tone": "poetic",
+  "len": "s",
+  "text": "Somewhere between the dreams you carry and the steps you take, a beautiful life is slowly unfolding."
+ },
+ {
+  "id": 3,
+  "lang": "en",
+  "cat": 1,
+  "tone": "poetic",
+  "len": "s",
+  "text": "Let the morning light remind you that even after the longest night, the world knows how to begin again."
+ },
+ {
+  "id": 4,
+  "lang": "en",
+  "cat": 3,
+  "tone": "poetic",
+  "len": "s",
+  "text": "Not every flower blooms in spring. Not every dream comes true on schedule. Your time is still your own."
+ },
+ {
+  "id": 5,
+  "lang": "en",
+  "cat": 10,
+  "tone": "poetic",
+  "len": "s",
+  "text": "May your heart remain soft, your dreams remain big, and your courage remain stronger than your doubts."
+ },
+ {
+  "id": 6,
+  "lang": "en",
+  "cat": 2,
+  "tone": "warm",
+  "len": "s",
+  "text": "Hey, just a little reminder: You don't have to earn your worth. You were worthy long before your achievements."
+ },
+ {
+  "id": 7,
+  "lang": "en",
+  "cat": 8,
+  "tone": "warm",
+  "len": "m",
+  "text": "I hope someone makes you smile today. And if nobody does, I hope you remember that you can still find reasons to smile."
+ },
+ {
+  "id": 8,
+  "lang": "en",
+  "cat": 4,
+  "tone": "warm",
+  "len": "s",
+  "text": "Take care of the person you see in the mirror. That person has been with you through everything."
+ },
+ {
+  "id": 9,
+  "lang": "en",
+  "cat": 10,
+  "tone": "warm",
+  "len": "s",
+  "text": "May today bring you the kind of happiness that doesn't need a reason."
+ },
+ {
+  "id": 10,
+  "lang": "en",
+  "cat": 8,
+  "tone": "warm",
+  "len": "s",
+  "text": "You deserve conversations that make you smile, people who appreciate you, and moments that make life feel lighter."
+ },
+ {
+  "id": 11,
+  "lang": "en",
+  "cat": 3,
+  "tone": "motivational",
+  "len": "m",
+  "text": "Your future is being built by the little decisions you make today. Make one decision your future self will thank you for."
+ },
+ {
+  "id": 12,
+  "lang": "en",
+  "cat": 2,
+  "tone": "motivational",
+  "len": "m",
+  "text": "You don't need a perfect plan. You need the courage to take the first step and the patience to keep walking."
+ },
+ {
+  "id": 13,
+  "lang": "en",
+  "cat": 11,
+  "tone": "motivational",
+  "len": "s",
+  "text": "Keep going. Quiet progress is still progress, even when nobody is clapping for you."
+ },
+ {
+  "id": 14,
+  "lang": "en",
+  "cat": 9,
+  "tone": "motivational",
+  "len": "s",
+  "text": "One difficult chapter cannot define an entire story. Keep writing."
+ },
+ {
+  "id": 15,
+  "lang": "en",
+  "cat": 3,
+  "tone": "motivational",
+  "len": "s",
+  "text": "Let your ambitions be bigger than your excuses, and your patience be stronger than your impatience."
+ },
+ {
+  "id": 16,
+  "lang": "en",
+  "cat": 5,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "Don't spend your entire life waiting for a perfect day. Learn to find something beautiful in an ordinary one."
+ },
+ {
+  "id": 17,
+  "lang": "en",
+  "cat": 6,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "People may remember what you achieved, but the kindness you leave behind is what makes a life meaningful."
+ },
+ {
+  "id": 18,
+  "lang": "en",
+  "cat": 7,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "Sometimes the strongest thing you can do is slow down, think clearly, and choose peace."
+ },
+ {
+  "id": 19,
+  "lang": "en",
+  "cat": 4,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "Never become so busy proving your worth that you forget to enjoy your life."
+ },
+ {
+  "id": 20,
+  "lang": "en",
+  "cat": 6,
+  "tone": "wisdom",
+  "len": "m",
+  "text": "A meaningful life is not measured only by how far you go, but also by how beautifully you treat people along the way."
+ },
+ {
+  "id": 21,
+  "lang": "en",
+  "cat": 4,
+  "tone": "calm",
+  "len": "s",
+  "text": "Today doesn't need to be impressive. It only needs to be honest, gentle, and yours."
+ },
+ {
+  "id": 22,
+  "lang": "en",
+  "cat": 5,
+  "tone": "warm",
+  "len": "s",
+  "text": "Open a window, take a slow breath, and let the morning remind you that you're still here and still growing."
+ },
+ {
+  "id": 23,
+  "lang": "en",
+  "cat": 1,
+  "tone": "calm",
+  "len": "s",
+  "text": "A slow start is still a start. Take your time and begin when you're ready."
+ },
+ {
+  "id": 24,
+  "lang": "en",
+  "cat": 7,
+  "tone": "calm",
+  "len": "s",
+  "text": "Whatever you're carrying today, you don't have to carry all of it at once."
+ },
+ {
+  "id": 25,
+  "lang": "en",
+  "cat": 8,
+  "tone": "warm",
+  "len": "s",
+  "text": "The people who love you aren't counting your mistakes. They're just glad you exist."
+ },
+ {
+  "id": 26,
+  "lang": "en",
+  "cat": 11,
+  "tone": "motivational",
+  "len": "s",
+  "text": "Consistency isn't glamorous. It's a quiet promise you keep to yourself, one morning at a time."
+ },
+ {
+  "id": 27,
+  "lang": "en",
+  "cat": 9,
+  "tone": "motivational",
+  "len": "s",
+  "text": "You've handled hard days before. That strength didn't disappear overnight."
+ },
+ {
+  "id": 28,
+  "lang": "en",
+  "cat": 12,
+  "tone": "warm",
+  "len": "s",
+  "text": "Celebrate the small win from yesterday, even if only you noticed it."
+ },
+ {
+  "id": 29,
+  "lang": "en",
+  "cat": 10,
+  "tone": "warm",
+  "len": "s",
+  "text": "May your day be filled with good news, good company, and a little good luck."
+ },
+ {
+  "id": 30,
+  "lang": "en",
+  "cat": 6,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "Patience isn't waiting around. It's trusting the process while you keep working."
+ },
+ {
+  "id": 31,
+  "lang": "en",
+  "cat": 7,
+  "tone": "calm",
+  "len": "s",
+  "text": "Let go of one worry this morning. It has been sitting in your mind long enough."
+ },
+ {
+  "id": 32,
+  "lang": "en",
+  "cat": 8,
+  "tone": "warm",
+  "len": "s",
+  "text": "Somebody out there is quietly proud of you. Let that be enough to start your day."
+ },
+ {
+  "id": 1001,
+  "lang": "ta",
+  "cat": 1,
+  "tone": "poetic",
+  "len": "s",
+  "text": "விடிந்துவிட்டது... நேற்றின் கவலைகளை கொஞ்சம் ஓரமாக வை. இன்று உனக்காக ஒரு புதிய வானம் காத்திருக்கிறது."
+ },
+ {
+  "id": 1002,
+  "lang": "ta",
+  "cat": 3,
+  "tone": "poetic",
+  "len": "s",
+  "text": "சில கனவுகள் பூக்க நேரம் எடுக்கும். அதற்காக அந்தக் கனவுகளின் அழகும், உன் முயற்சியின் மதிப்பும் குறைந்துவிடாது."
+ },
+ {
+  "id": 1003,
+  "lang": "ta",
+  "cat": 1,
+  "tone": "poetic",
+  "len": "s",
+  "text": "இரவு எவ்வளவு நீண்டிருந்தாலும் விடியல் வராமல் போனதில்லை. நம்பிக்கையோடு இரு."
+ },
+ {
+  "id": 1004,
+  "lang": "ta",
+  "cat": 6,
+  "tone": "poetic",
+  "len": "s",
+  "text": "உன் வாழ்க்கை ஒரு பயணம். மற்றவர்களின் வேகத்தைப் பார்த்து உன் பாதையின் அழகை மறந்துவிடாதே."
+ },
+ {
+  "id": 1005,
+  "lang": "ta",
+  "cat": 10,
+  "tone": "poetic",
+  "len": "s",
+  "text": "மனதில் நம்பிக்கை இருக்கட்டும்... கண்களில் கனவு இருக்கட்டும்... காலடியில் துணிச்சல் இருக்கட்டும்."
+ },
+ {
+  "id": 1006,
+  "lang": "ta",
+  "cat": 4,
+  "tone": "warm",
+  "len": "s",
+  "text": "எல்லோருக்காகவும் ஓடிக்கொண்டிருக்கிறாய்... இன்று கொஞ்சம் உனக்காகவும் வாழ்ந்துவிடு."
+ },
+ {
+  "id": 1007,
+  "lang": "ta",
+  "cat": 12,
+  "tone": "warm",
+  "len": "s",
+  "text": "உன்னை நீயே பாராட்டிக்கொள்ளவும் கற்றுக்கொள். நீ கடந்து வந்த பாதை உனக்கு மட்டும்தான் முழுமையாகத் தெரியும்."
+ },
+ {
+  "id": 1008,
+  "lang": "ta",
+  "cat": 8,
+  "tone": "warm",
+  "len": "s",
+  "text": "இன்று யாராவது உன்னைப் பார்த்து சிரித்தால், அந்தச் சிரிப்புக்கு ஒரு காரணமாக நீயும் இரு."
+ },
+ {
+  "id": 1009,
+  "lang": "ta",
+  "cat": 7,
+  "tone": "calm",
+  "len": "s",
+  "text": "உன் மனதுக்கு அமைதி தரும் விஷயங்களுக்கும் கொஞ்சம் நேரம் கொடு. அதுவும் வாழ்க்கையின் ஒரு முக்கியமான வெற்றிதான்."
+ },
+ {
+  "id": 1010,
+  "lang": "ta",
+  "cat": 4,
+  "tone": "warm",
+  "len": "s",
+  "text": "நீ எல்லோருக்கும் முக்கியமானவராக இருக்க முயற்சிக்கிறாய். உனக்கும் நீ முக்கியமானவராக இரு."
+ },
+ {
+  "id": 1011,
+  "lang": "ta",
+  "cat": 11,
+  "tone": "motivational",
+  "len": "s",
+  "text": "மெதுவாக நடந்தாலும் பரவாயில்லை... நின்றுவிடாமல் நடப்பதுதான் முக்கியம்."
+ },
+ {
+  "id": 1012,
+  "lang": "ta",
+  "cat": 11,
+  "tone": "motivational",
+  "len": "s",
+  "text": "உன் முயற்சிகள் இன்று கண்ணுக்குத் தெரியாமல் இருக்கலாம். ஆனால் நாளைய வெற்றிக்கு அவைதான் அடித்தளம்."
+ },
+ {
+  "id": 1013,
+  "lang": "ta",
+  "cat": 9,
+  "tone": "motivational",
+  "len": "s",
+  "text": "தோல்வி உன் கதையின் முடிவல்ல. இன்னும் எழுதப்படாத பக்கங்கள்தான் உன் வாழ்க்கையில் அதிகம்."
+ },
+ {
+  "id": 1014,
+  "lang": "ta",
+  "cat": 2,
+  "tone": "motivational",
+  "len": "s",
+  "text": "உன்னால் முடியும் என்ற நம்பிக்கையை மட்டும் விட்டுவிடாதே. மற்றவை எல்லாம் காலப்போக்கில் கற்றுக்கொள்ளலாம்."
+ },
+ {
+  "id": 1015,
+  "lang": "ta",
+  "cat": 3,
+  "tone": "motivational",
+  "len": "s",
+  "text": "ஒரு சிறிய முயற்சியும் முயற்சிதான். இன்று ஒரு அடி எடுத்து வை. நாளை இன்னொரு அடி."
+ },
+ {
+  "id": 1016,
+  "lang": "ta",
+  "cat": 6,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "எல்லாவற்றையும் இன்றே புரிந்துகொள்ள வேண்டியதில்லை. சில பதில்கள் காலம் சொல்லும்போதுதான் அழகாக இருக்கும்."
+ },
+ {
+  "id": 1017,
+  "lang": "ta",
+  "cat": 6,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "வாழ்க்கையில் உயர்வது முக்கியம். ஆனால் உயரும்போது மனிதநேயத்தை இழக்காமல் இருப்பதுதான் இன்னும் முக்கியம்."
+ },
+ {
+  "id": 1018,
+  "lang": "ta",
+  "cat": 5,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "மகிழ்ச்சி பெரிய விஷயங்களில் மட்டுமில்லை. நிம்மதியான ஒரு காலை, உண்மையான ஒரு சிரிப்பு, அன்பான ஒரு வார்த்தை... இதுவும் வாழ்க்கைதான்."
+ },
+ {
+  "id": 1019,
+  "lang": "ta",
+  "cat": 6,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "மற்றவர்களின் வாழ்க்கையை அளவுகோலாக வைத்து உன் மகிழ்ச்சியை அளக்காதே. உனக்கான பாதை உனக்கென்று தனித்துவமானது."
+ },
+ {
+  "id": 1020,
+  "lang": "ta",
+  "cat": 8,
+  "tone": "wisdom",
+  "len": "s",
+  "text": "நல்லது செய்யும் மனதை மட்டும் கைவிடாதே. உலகம் மாறாவிட்டாலும், ஒருவருடைய உலகம் உன்னால் அழகாகலாம்."
+ },
+ {
+  "id": 1021,
+  "lang": "ta",
+  "cat": 1,
+  "tone": "calm",
+  "len": "s",
+  "text": "இன்றைய நாளை அவசரமில்லாமல் தொடங்கு. உனக்கான நேரம் உன்னிடம்தான் இருக்கிறது."
+ },
+ {
+  "id": 1022,
+  "lang": "ta",
+  "cat": 1,
+  "tone": "motivational",
+  "len": "s",
+  "text": "நேற்று நடந்ததை மாற்ற முடியாது. ஆனால் இன்றைய காலையை அழகாக்க முடியும்."
+ },
+ {
+  "id": 1023,
+  "lang": "ta",
+  "cat": 2,
+  "tone": "motivational",
+  "len": "s",
+  "text": "உன் மீது நீ வைக்கும் நம்பிக்கைதான் எல்லா வெற்றிகளுக்கும் முதல் படி."
+ },
+ {
+  "id": 1024,
+  "lang": "ta",
+  "cat": 5,
+  "tone": "warm",
+  "len": "s",
+  "text": "சின்னச் சின்ன சந்தோஷங்களைக் கொண்டாடு. அவைதான் நாட்களை அழகாக்குகின்றன."
+ },
+ {
+  "id": 1025,
+  "lang": "ta",
+  "cat": 7,
+  "tone": "calm",
+  "len": "s",
+  "text": "மனதில் உள்ள பாரத்தை இன்று கொஞ்சம் இறக்கி வை. நிம்மதியும் உனக்குச் சொந்தம்தான்."
+ },
+ {
+  "id": 1026,
+  "lang": "ta",
+  "cat": 8,
+  "tone": "warm",
+  "len": "s",
+  "text": "உன்னை நினைத்து பெருமைப்படுபவர்கள் இருக்கிறார்கள். அதை நினைவில் வைத்துக்கொள்."
+ },
+ {
+  "id": 1027,
+  "lang": "ta",
+  "cat": 9,
+  "tone": "motivational",
+  "len": "s",
+  "text": "விழுந்தாலும் பரவாயில்லை. எழுந்து நடக்கும் மனதுதான் உன் உண்மையான பலம்."
+ },
+ {
+  "id": 1028,
+  "lang": "ta",
+  "cat": 10,
+  "tone": "warm",
+  "len": "s",
+  "text": "இன்று உனக்கு நல்ல செய்திகளும், நல்ல மனிதர்களும், நிறைந்த நிம்மதியும் கிடைக்கட்டும்."
+ }
+]
