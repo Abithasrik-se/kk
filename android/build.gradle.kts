@@ -25,9 +25,20 @@ subprojects {
 
 gradle.projectsEvaluated {
     rootProject.subprojects.forEach { project ->
-        project.tasks.withType<org.gradle.api.tasks.compile.JavaCompile>().configureEach {
-            sourceCompatibility = JavaVersion.VERSION_17.toString()
-            targetCompatibility = JavaVersion.VERSION_17.toString()
+        if (project.plugins.hasPlugin("com.android.library")) {
+            project.extensions.configure<com.android.build.api.dsl.LibraryExtension>("android") {
+                compileOptions {
+                    sourceCompatibility = JavaVersion.VERSION_17
+                    targetCompatibility = JavaVersion.VERSION_17
+                }
+            }
+        } else if (project.plugins.hasPlugin("com.android.application")) {
+            project.extensions.configure<com.android.build.api.dsl.ApplicationExtension>("android") {
+                compileOptions {
+                    sourceCompatibility = JavaVersion.VERSION_17
+                    targetCompatibility = JavaVersion.VERSION_17
+                }
+            }
         }
         project.tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
             compilerOptions {
