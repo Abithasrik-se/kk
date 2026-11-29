@@ -20,32 +20,39 @@ subprojects {
     project.layout.buildDirectory.value(newSubprojectBuildDir)
 }
 subprojects {
-    project.evaluationDependsOn(":app")
-}
-
-gradle.projectsEvaluated {
-    rootProject.subprojects.forEach { project ->
-        if (project.plugins.hasPlugin("com.android.library")) {
-            project.extensions.configure<com.android.build.api.dsl.LibraryExtension>("android") {
-                compileOptions {
-                    sourceCompatibility = JavaVersion.VERSION_17
-                    targetCompatibility = JavaVersion.VERSION_17
-                }
-            }
-        } else if (project.plugins.hasPlugin("com.android.application")) {
-            project.extensions.configure<com.android.build.api.dsl.ApplicationExtension>("android") {
+    plugins.withId("com.android.library") {
+        afterEvaluate {
+            extensions.configure<com.android.build.api.dsl.LibraryExtension>("android") {
                 compileOptions {
                     sourceCompatibility = JavaVersion.VERSION_17
                     targetCompatibility = JavaVersion.VERSION_17
                 }
             }
         }
-        project.tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    }
+
+    plugins.withId("com.android.application") {
+        afterEvaluate {
+            extensions.configure<com.android.build.api.dsl.ApplicationExtension>("android") {
+                compileOptions {
+                    sourceCompatibility = JavaVersion.VERSION_17
+                    targetCompatibility = JavaVersion.VERSION_17
+                }
+            }
+        }
+    }
+
+    plugins.withId("org.jetbrains.kotlin.android") {
+        tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
             compilerOptions {
                 jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
             }
         }
     }
+}
+
+subprojects {
+    project.evaluationDependsOn(":app")
 }
 
 tasks.register<Delete>("clean") {
